@@ -286,27 +286,43 @@ section[data-testid="stSidebar"] input::placeholder {
 }
 
 /* Main action cards & download button */
-section[data-testid="stMain"] button[kind="secondary"],
+section[data-testid="stMain"] div[data-testid="stButton"] > button,
+.st-key-quick_1 button,
+.st-key-quick_2 button,
+.st-key-quick_3 button,
 div[data-testid="stDownloadButton"] button {
+    background: #FFFFFF !important;
     background-color: #FFFFFF !important;
     border: 1px solid #ECECF2 !important;
     border-radius: 14px !important;
     color: #111827 !important;
     padding: 0.85rem 1rem !important;
     text-align: left !important;
-    box-shadow: 0 2px 8px rgba(17, 24, 39, 0.02) !important;
+    box-shadow: 0 2px 8px rgba(17, 24, 39, 0.04) !important;
 }
-section[data-testid="stMain"] button[kind="secondary"]:hover,
+section[data-testid="stMain"] div[data-testid="stButton"] > button *,
+.st-key-quick_1 button *,
+.st-key-quick_2 button *,
+.st-key-quick_3 button *,
+div[data-testid="stDownloadButton"] button * {
+    color: #111827 !important;
+}
+section[data-testid="stMain"] div[data-testid="stButton"] > button:hover,
+.st-key-quick_1 button:hover,
+.st-key-quick_2 button:hover,
+.st-key-quick_3 button:hover,
 div[data-testid="stDownloadButton"] button:hover {
+    background: #FAF8FF !important;
     background-color: #FAF8FF !important;
     border-color: #C4B5FD !important;
 }
-section[data-testid="stMain"] button[kind="primary"] {
+section[data-testid="stMain"] div[data-testid="stButton"] > button[kind="primary"] {
+    background: #7C3AED !important;
     background-color: #7C3AED !important;
     border: 1px solid #7C3AED !important;
     border-radius: 10px !important;
 }
-section[data-testid="stMain"] button[kind="primary"] * {
+section[data-testid="stMain"] div[data-testid="stButton"] > button[kind="primary"] * {
     color: #FFFFFF !important;
 }
 
@@ -568,13 +584,13 @@ def main() -> None:
                 quick_prompt = None
                 c1, c2, c3 = st.columns(3)
                 with c1:
-                    if st.button("**Explain Concept**\n\nIdeal op-amp assumptions with negative feedback.", use_container_width=True):
+                    if st.button("**Explain Concept**\n\nIdeal op-amp assumptions with negative feedback.", key="quick_1", use_container_width=True):
                         quick_prompt = "What are the ideal operational amplifier assumptions with negative feedback?"
                 with c2:
-                    if st.button("**Solve Numerical**\n\n9V across 1.5kΩ — find current & power.", use_container_width=True):
+                    if st.button("**Solve Numerical**\n\n9V across 1.5kΩ — find current & power.", key="quick_2", use_container_width=True):
                         quick_prompt = "9V, 1.5kΩ"
                 with c3:
-                    if st.button("**Check Facts**\n\nWhat is Early voltage (VA) in a BJT?", use_container_width=True):
+                    if st.button("**Check Facts**\n\nWhat is Early voltage (VA) in a BJT?", key="quick_3", use_container_width=True):
                         quick_prompt = "What is the Early voltage (VA) in a bipolar junction transistor?"
 
             user_input = st.chat_input("Ask me an electronics question or numerical problem...") or quick_prompt
