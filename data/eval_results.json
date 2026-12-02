@@ -1,0 +1,315 @@
+{
+  "num_questions": 15,
+  "vector_only": {
+    "top5_hits": 14,
+    "top5_hit_rate": 93.3,
+    "mrr_at_5": 0.856
+  },
+  "hybrid_rerank": {
+    "top5_hits": 15,
+    "top5_hit_rate": 100.0,
+    "mrr_at_5": 0.889
+  },
+  "details": [
+    {
+      "qid": "Q1",
+      "topic": "Ohm's Law",
+      "question": "What is Ohm's law and how are voltage, current, and resistance related?",
+      "expected": "Fiore_DC_Electrical_Circuit_Analysis.pdf pp.[47, 48, 50]",
+      "vector_hit": true,
+      "vector_mrr": 0.333,
+      "vector_top3": [
+        "DC Circuit Analysis p.78",
+        "Reference Pack p.1",
+        "DC Circuit Analysis p.79"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 1.0,
+      "hybrid_top3": [
+        "DC Circuit Analysis p.79",
+        "DC Circuit Analysis p.117",
+        "DC Circuit Analysis p.83"
+      ]
+    },
+    {
+      "qid": "Q2",
+      "topic": "Kirchhoff's Voltage Law",
+      "question": "State Kirchhoff's Voltage Law (KVL) for a closed loop.",
+      "expected": "Fiore_DC_Electrical_Circuit_Analysis.pdf pp.[74, 79, 82]",
+      "vector_hit": true,
+      "vector_mrr": 1.0,
+      "vector_top3": [
+        "DC Circuit Analysis p.82",
+        "Reference Pack p.3",
+        "DC Circuit Analysis p.117"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 1.0,
+      "hybrid_top3": [
+        "DC Circuit Analysis p.82",
+        "Reference Pack p.3",
+        "DC Circuit Analysis p.115"
+      ]
+    },
+    {
+      "qid": "Q3",
+      "topic": "Voltage Divider Rule",
+      "question": "How does the voltage divider rule work in a series resistive circuit?",
+      "expected": "Fiore_DC_Electrical_Circuit_Analysis.pdf pp.[88, 89, 90]",
+      "vector_hit": true,
+      "vector_mrr": 1.0,
+      "vector_top3": [
+        "DC Circuit Analysis p.91",
+        "DC Circuit Analysis p.83",
+        "DC Circuit Analysis p.144"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 1.0,
+      "hybrid_top3": [
+        "DC Circuit Analysis p.91",
+        "DC Circuit Analysis p.83",
+        "DC Circuit Analysis p.82"
+      ]
+    },
+    {
+      "qid": "Q4",
+      "topic": "Th\u00e9venin's Theorem",
+      "question": "How do you find the Th\u00e9venin equivalent voltage and resistance of a network?",
+      "expected": "Fiore_DC_Electrical_Circuit_Analysis.pdf pp.[170, 181, 182]",
+      "vector_hit": true,
+      "vector_mrr": 1.0,
+      "vector_top3": [
+        "DC Circuit Analysis p.183",
+        "DC Circuit Analysis p.198",
+        "DC Circuit Analysis p.159"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 1.0,
+      "hybrid_top3": [
+        "DC Circuit Analysis p.185",
+        "DC Circuit Analysis p.142",
+        "DC Circuit Analysis p.181"
+      ]
+    },
+    {
+      "qid": "Q5",
+      "topic": "Norton's Theorem",
+      "question": "What is Norton's theorem and how is it related to Th\u00e9venin's equivalent?",
+      "expected": "Fiore_DC_Electrical_Circuit_Analysis.pdf pp.[170, 187, 198]",
+      "vector_hit": true,
+      "vector_mrr": 1.0,
+      "vector_top3": [
+        "DC Circuit Analysis p.187",
+        "DC Circuit Analysis p.198",
+        "DC Circuit Analysis p.181"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 1.0,
+      "hybrid_top3": [
+        "DC Circuit Analysis p.187",
+        "DC Circuit Analysis p.181",
+        "DC Circuit Analysis p.198"
+      ]
+    },
+    {
+      "qid": "Q6",
+      "topic": "Maximum Power Transfer",
+      "question": "Explain the Maximum Power Transfer Theorem for DC circuits.",
+      "expected": "Fiore_DC_Electrical_Circuit_Analysis.pdf pp.[170, 188, 189]",
+      "vector_hit": true,
+      "vector_mrr": 1.0,
+      "vector_top3": [
+        "DC Circuit Analysis p.191",
+        "DC Circuit Analysis p.5",
+        "DC Circuit Analysis p.188"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 1.0,
+      "hybrid_top3": [
+        "DC Circuit Analysis p.191",
+        "DC Circuit Analysis p.188",
+        "DC Circuit Analysis p.188"
+      ]
+    },
+    {
+      "qid": "Q7",
+      "topic": "Nodal Analysis",
+      "question": "How does nodal analysis solve for node voltages in a multi-source DC circuit?",
+      "expected": "Fiore_DC_Electrical_Circuit_Analysis.pdf pp.[214, 215, 216]",
+      "vector_hit": true,
+      "vector_mrr": 0.5,
+      "vector_top3": [
+        "DC Circuit Analysis p.243",
+        "DC Circuit Analysis p.215",
+        "DC Circuit Analysis p.5"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 1.0,
+      "hybrid_top3": [
+        "DC Circuit Analysis p.215",
+        "DC Circuit Analysis p.243",
+        "DC Circuit Analysis p.214"
+      ]
+    },
+    {
+      "qid": "Q8",
+      "topic": "RC Time Constant",
+      "question": "What is the RC time constant tau and how long does a capacitor take to charge?",
+      "expected": "Fiore_DC_Electrical_Circuit_Analysis.pdf pp.[275, 276, 277]",
+      "vector_hit": true,
+      "vector_mrr": 1.0,
+      "vector_top3": [
+        "DC Circuit Analysis p.280",
+        "Reference Pack p.4",
+        "DC Circuit Analysis p.279"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 1.0,
+      "hybrid_top3": [
+        "DC Circuit Analysis p.275",
+        "Reference Pack p.4",
+        "DC Circuit Analysis p.279"
+      ]
+    },
+    {
+      "qid": "Q9",
+      "topic": "Zener Diode",
+      "question": "How does a Zener diode regulate voltage in reverse breakdown?",
+      "expected": "Fiore_Semiconductor_Devices.pdf pp.[47, 48, 49]",
+      "vector_hit": true,
+      "vector_mrr": 1.0,
+      "vector_top3": [
+        "Semiconductor Devices p.56",
+        "Semiconductor Devices p.111",
+        "Semiconductor Devices p.47"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 1.0,
+      "hybrid_top3": [
+        "Semiconductor Devices p.47",
+        "Semiconductor Devices p.49",
+        "Semiconductor Devices p.78"
+      ]
+    },
+    {
+      "qid": "Q10",
+      "topic": "Schottky Diode",
+      "question": "What is a Schottky diode and why is it used for fast switching?",
+      "expected": "Fiore_Semiconductor_Devices.pdf pp.[47, 54, 56]",
+      "vector_hit": true,
+      "vector_mrr": 1.0,
+      "vector_top3": [
+        "Semiconductor Devices p.54",
+        "Semiconductor Devices p.56",
+        "Semiconductor Devices p.109"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 1.0,
+      "hybrid_top3": [
+        "Semiconductor Devices p.54",
+        "Semiconductor Devices p.399",
+        "Semiconductor Devices p.54"
+      ]
+    },
+    {
+      "qid": "Q11",
+      "topic": "Early Voltage",
+      "question": "What is the Early voltage (VA) in a bipolar junction transistor?",
+      "expected": "Fiore_Semiconductor_Devices.pdf pp.[90, 96, 97]",
+      "vector_hit": false,
+      "vector_mrr": 0.0,
+      "vector_top3": [
+        "Semiconductor Devices p.94",
+        "Semiconductor Devices p.8",
+        "Semiconductor Devices p.388"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 0.333,
+      "hybrid_top3": [
+        "Semiconductor Devices p.94",
+        "Semiconductor Devices p.116",
+        "Semiconductor Devices p.90"
+      ]
+    },
+    {
+      "qid": "Q12",
+      "topic": "Ebers-Moll Model",
+      "question": "Explain the Ebers-Moll model for a BJT transistor.",
+      "expected": "Fiore_Semiconductor_Devices.pdf pp.[90, 101, 102]",
+      "vector_hit": true,
+      "vector_mrr": 1.0,
+      "vector_top3": [
+        "Semiconductor Devices p.101",
+        "Semiconductor Devices p.112",
+        "Semiconductor Devices p.102"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 1.0,
+      "hybrid_top3": [
+        "Semiconductor Devices p.112",
+        "Semiconductor Devices p.102",
+        "Semiconductor Devices p.112"
+      ]
+    },
+    {
+      "qid": "Q13",
+      "topic": "JFET Pinch-off",
+      "question": "What is pinch-off voltage (Vp) in a JFET?",
+      "expected": "Fiore_Semiconductor_Devices.pdf pp.[266, 267, 268]",
+      "vector_hit": true,
+      "vector_mrr": 1.0,
+      "vector_top3": [
+        "Semiconductor Devices p.267",
+        "Semiconductor Devices p.292",
+        "Semiconductor Devices p.268"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 1.0,
+      "hybrid_top3": [
+        "Semiconductor Devices p.267",
+        "Semiconductor Devices p.268",
+        "Semiconductor Devices p.292"
+      ]
+    },
+    {
+      "qid": "Q14",
+      "topic": "Darlington Pair",
+      "question": "How does a Darlington pair increase current gain?",
+      "expected": "Fiore_Semiconductor_Devices.pdf pp.[181, 182, 184]",
+      "vector_hit": true,
+      "vector_mrr": 1.0,
+      "vector_top3": [
+        "Semiconductor Devices p.182",
+        "Semiconductor Devices p.254",
+        "Semiconductor Devices p.181"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 0.5,
+      "hybrid_top3": [
+        "Semiconductor Devices p.253",
+        "Semiconductor Devices p.181",
+        "Semiconductor Devices p.190"
+      ]
+    },
+    {
+      "qid": "Q15",
+      "topic": "Ideal Op-Amp Assumptions",
+      "question": "What are the ideal operational amplifier assumptions with negative feedback?",
+      "expected": "Electronics_Reference_Pack.pdf pp.[6]",
+      "vector_hit": true,
+      "vector_mrr": 1.0,
+      "vector_top3": [
+        "Reference Pack p.6",
+        "Semiconductor Devices p.154",
+        "Semiconductor Devices p.158"
+      ],
+      "hybrid_hit": true,
+      "hybrid_mrr": 0.5,
+      "hybrid_top3": [
+        "Semiconductor Devices p.174",
+        "Reference Pack p.6",
+        "Semiconductor Devices p.130"
+      ]
+    }
+  ]
+}
